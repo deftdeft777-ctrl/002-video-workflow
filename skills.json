@@ -1,0 +1,82 @@
+[
+  {
+    "name": "seedance-2.0",
+    "level": "必需",
+    "purpose": "分镜与生成提示词",
+    "repo": "https://github.com/Emily2040/seedance-2.0",
+    "license": "MIT",
+    "version": "6.7.0",
+    "subdir": null,
+    "commit": "4668457e560eee06e95d7fcfdf441c8c0bba802e"
+  },
+  {
+    "name": "canvas-design",
+    "level": "必需",
+    "purpose": "关键帧、海报、封面帧",
+    "repo": "https://github.com/anthropics/skills",
+    "license": "Apache-2.0",
+    "version": "2026-12-15 验证",
+    "subdir": "skills/canvas-design",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+  },
+  {
+    "name": "video-shotcraft",
+    "level": "可选",
+    "purpose": "代码渲染动效镜头配方",
+    "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+    "license": "Apache-2.0",
+    "version": "2026-12-15 验证",
+    "subdir": null,
+    "commit": "16e66b021d9d33096c06a45afcfe5615e581dc72"
+  },
+  {
+    "name": "hyperframes",
+    "level": "可选",
+    "purpose": "HTML 写视频逐帧渲染（含 cli/registry/slideshow）",
+    "repo": "https://github.com/heygen-com/hyperframes",
+    "license": "Apache-2.0",
+    "version": "2026-12-15 验证",
+    "subdir": null,
+    "commit": "a6cbf852f3404a63a9972dc55228811b842900dd"
+  },
+  {
+    "name": "review-animations",
+    "level": "可选",
+    "purpose": "交付前查节奏与缓动",
+    "repo": "https://github.com/emilkowalski/skills",
+    "license": "MIT",
+    "version": "2026-12-15 验证",
+    "subdir": null,
+    "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2"
+  },
+  {
+    "name": "scenario-video-color-grade",
+    "level": "可选",
+    "purpose": "影调库、LUT 烘焙与应用",
+    "repo": "https://github.com/scenario-labs/skills",
+    "license": "MIT",
+    "version": "2026-12-15 验证",
+    "subdir": null,
+    "commit": "ba5474f9524b504f77834029e88bc6eac863325d"
+  },
+  {
+    "name": "video-qa",
+    "level": "可选",
+    "purpose": "成片审查（响度、黑帧、字幕安全区、联系表）",
+    "repo": "https://github.com/github774/claude-video-studio",
+    "license": "MIT",
+    "version": "2026-12-15 验证",
+    "subdir": "plugins/video-studio/skills/video-qa",
+    "commit": "5e5394be54c109d712dd6d809d476ce8af71e045"
+  },
+  {
+    "name": "voxcpm2",
+    "level": "必需（本地配音）",
+    "purpose": "VoxCPM2 中文配音（情绪描述/声音设计/克隆）",
+    "repo": "https://github.com/OpenBMB/VoxCPM",
+    "license": "Apache-2.0（模型）",
+    "version": "官方仓库",
+    "subdir": null,
+    "note": "本地模型工具，非第三方 Skill；无显卡可用 bluryar/VoxCPM.cpp + VoxCPM-GGUF 量化路线"
+  }
+]
