@@ -12,6 +12,29 @@
 
 这套东西就是我自己玩视频的方法，整理出来给和我一样的人。
 
+<table>
+<tr>
+<td width="20%"><img src="assets/styles/pixel.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/anime.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/watercolor.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/clay.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/cyberpunk.jpg" width="100%"></td>
+</tr>
+<tr>
+<td width="20%"><img src="assets/styles/ink.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/lego.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/3d.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/comic.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/realistic.jpg" width="100%"></td>
+</tr>
+</table>
+
+<p align="center">同一个想法，换个画风就是另一条片子。像素、日漫、水彩、黏土、赛博朋克、国风水墨、乐高、3D 动画、复古漫画、真人——流程不变，换的只是生成时的风格描述。</p>
+
+<p align="center"><a href="assets/pixel-demo.mp4"><img src="assets/styles/pixel.jpg" width="720"></a></p>
+
+<p align="center">👆 点开看像素风示例成品（35 秒，最后一镜角色对镜头说话，配音对口型）</p>
+
 ## 这是给谁的
 
 - **在用 Muse（或其他能读 Skill 的智能体）的人**，想拿它生成点有意思的小视频玩。
@@ -39,12 +62,7 @@ Muse 会自己判断你的硬件够不够、该装哪几样，本地模型下载
 
 ## 能做成什么样
 
-仓库附了两条示例，都是同一套流程做出来的，只是画风不同：
-
-- **像素风版**：宿舍夜晚，学生用这套流程把想法做成片，最后一镜角色对镜头说话，配音对口型。
-- **真人版**：同一个故事，真人实拍感画风。
-
-分镜、台词和每一步怎么做，见 [examples/示例视频.md](examples/示例视频.md)。画风随你换：像素、动漫、水彩、黏土、真人……流程不变，换的只是生成时的风格描述。这正是这套东西好玩的地方。
+上面那条像素风示例，就是这套流程完整做出来的：宿舍夜晚，学生把想法做成片，最后一镜对镜头说话。分镜、台词和每一步怎么做，见 [examples/示例视频.md](examples/示例视频.md)。
 
 ## 傻瓜教程：九步做一条小视频
 
