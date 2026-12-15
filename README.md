@@ -4,6 +4,8 @@
 
 **给 Muse 用户的一套免费小视频方案：把你脑子里有意思的想法，做成一条能发出去的小视频，几乎不花钱。**
 
+> English version: [README.en.md](README.en.md)
+>
 > A free, beginner-friendly workflow for Muse users to turn fun ideas into short videos in any style — pixel art, anime, realistic, whatever you like. Generation uses Muse's built-in video model; voiceover, music, lip-sync, subtitles and review run locally with free open-source tools.
 
 我做这个不是为了拍电影，也不是做高质量短剧——说实话，拿这套也实现不了那个，画面质量取决于你用的智能体自带的视频模型，有些智能体的模型已经很顶尖了，再谈“高质量”没意义。
