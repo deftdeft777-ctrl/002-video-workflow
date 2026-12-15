@@ -1,6 +1,6 @@
 # 002 · Video Workflow
 
-**A free short-video setup for Muse users: turn a fun idea into a shareable little video, for almost no money.**
+**A free short-video setup for Muse and other agent users: turn a fun idea into a shareable little video, for almost no money.**
 
 > 中文版见 [README.md](README.md)
 
@@ -34,7 +34,7 @@ This is for **playing**. A pixel-art skit, a dorm-room moment, a birthday video 
 </tr>
 </table>
 
-Same idea, different style, different video. Pixel, watercolor, paper-cut, anime, clay, cyberpunk, building blocks, 3D, oil painting, retro comic, ink wash, realistic — and the one in the middle is free style: whatever you imagine. The pipeline stays the same; only the style prompt changes.
+Styles are unlimited. These thirteen are just templates I made: pixel, watercolor, paper-cut, anime, clay, cyberpunk, building blocks, 3D, oil painting, retro comic, ink wash, realistic — and the one in the middle is free style. Invent your own. The pipeline stays the same; only the style prompt changes.
 
 https://github.com/user-attachments/assets/85f4cbd5-c26a-491a-8225-d5ae8e9fc6ae
 
