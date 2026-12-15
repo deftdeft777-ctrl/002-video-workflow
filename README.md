@@ -14,22 +14,31 @@
 
 <table>
 <tr>
-<td width="20%"><img src="assets/styles/pixel.jpg" width="100%"></td>
-<td width="20%"><img src="assets/styles/anime.jpg" width="100%"></td>
-<td width="20%"><img src="assets/styles/watercolor.jpg" width="100%"></td>
+<td width="25%"><img src="assets/styles/pixel.jpg" width="100%"></td>
+<td width="25%"><img src="assets/styles/watercolor.jpg" width="100%"></td>
+<td width="25%"><img src="assets/styles/papercut.jpg" width="100%"></td>
+<td width="25%"><img src="assets/styles/anime.jpg" width="100%"></td>
+</tr>
+</table>
+<table>
+<tr>
 <td width="20%"><img src="assets/styles/clay.jpg" width="100%"></td>
 <td width="20%"><img src="assets/styles/cyberpunk.jpg" width="100%"></td>
-</tr>
-<tr>
-<td width="20%"><img src="assets/styles/ink.jpg" width="100%"></td>
-<td width="20%"><img src="assets/styles/lego.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/free.jpg" width="100%"></td>
+<td width="20%"><img src="assets/styles/blocks.jpg" width="100%"></td>
 <td width="20%"><img src="assets/styles/3d.jpg" width="100%"></td>
-<td width="20%"><img src="assets/styles/comic.jpg" width="100%"></td>
-<td width="20%"><img src="assets/styles/realistic.jpg" width="100%"></td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="25%"><img src="assets/styles/oil.jpg" width="100%"></td>
+<td width="25%"><img src="assets/styles/comic.jpg" width="100%"></td>
+<td width="25%"><img src="assets/styles/ink.jpg" width="100%"></td>
+<td width="25%"><img src="assets/styles/realistic.jpg" width="100%"></td>
 </tr>
 </table>
 
-<p align="center">同一个想法，换个画风就是另一条片子。像素、日漫、水彩、黏土、赛博朋克、国风水墨、乐高、3D 动画、复古漫画、真人——流程不变，换的只是生成时的风格描述。</p>
+<p align="center">同一个想法，换个画风就是另一条片子。像素、水彩、剪纸、日漫、黏土、赛博朋克、积木、3D 动画、油画、复古漫画、国风水墨、真人，中间那张是自由画风——你想什么样就什么样。流程不变，换的只是生成时的风格描述。</p>
 
 <p align="center"><a href="assets/pixel-demo.mp4"><img src="assets/styles/pixel.jpg" width="720"></a></p>
 
