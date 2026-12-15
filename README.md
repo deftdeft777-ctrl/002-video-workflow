@@ -8,7 +8,7 @@
 >
 > A free, beginner-friendly workflow for Muse users to turn fun ideas into short videos in any style — pixel art, anime, realistic, whatever you like. Generation uses Muse's built-in video model; voiceover, music, lip-sync, subtitles and review run locally with free open-source tools.
 
-我做这个不是为了拍电影，也不是做高质量短剧——说实话，拿这套也实现不了那个，画面质量取决于你用的智能体自带的视频模型，有些智能体的模型已经很顶尖了，再谈“高质量”没意义。
+我做这个不是为了拍电影，也不是做高质量短剧。说实话，靠这套也做不了那种。画面质量取决于智能体自带的视频模型，有些模型已经很顶尖了，再拿「高质量」当卖点没意义。
 
 我想做的是另一件事：**自己玩。** 脑子里冒出一个有意思的点子——像素风小剧场、宿舍日常、给朋友的生日视频、游戏名场面复刻——用 Muse 生成画面，剩下的配音、配乐、对口型、字幕、审查全部用免费开源工具在自己电脑上跑完。不用为每个环节订阅一个服务，不用按秒计费。
 
