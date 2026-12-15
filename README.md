@@ -40,9 +40,9 @@
 
 <p align="center">同一个想法，换个画风就是另一条片子。像素、水彩、剪纸、日漫、黏土、赛博朋克、积木、3D 动画、油画、复古漫画、国风水墨、真人，中间那张是自由画风——你想什么样就什么样。流程不变，换的只是生成时的风格描述。</p>
 
-<p align="center"><a href="assets/pixel-demo.mp4"><img src="assets/styles/pixel.jpg" width="720"></a></p>
+<p align="center"><video src="https://github.com/user-attachments/assets/85f4cbd5-c26a-491a-8225-d5ae8e9fc6ae" controls width="720"></video></p>
 
-<p align="center">👆 点开看像素风示例成品（35 秒，最后一镜角色对镜头说话，配音对口型）</p>
+<p align="center">👆 像素风示例成品（35 秒，最后一镜角色对镜头说话，配音对口型）</p>
 
 ## 这是给谁的
 
